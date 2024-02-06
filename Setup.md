@@ -21,6 +21,7 @@ Visit [the Discord developer portal](https://discord.com/developers/applications
 2. Click on "Bot" from the left sidebar
 3. It might ask you to create a bot, if it does, do that
 4. Click on "Reset Token" and copy that token (we will need it shortly after)
+5. Give the bot all the intents available
 
 # 3. Download PYMusicBot
 We need to now download the files of PYMusicBot<br>
