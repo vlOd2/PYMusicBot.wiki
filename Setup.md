@@ -41,5 +41,4 @@ You've have the bot ready to be used, but there is no server for it to be used i
 1. Get the ID of server (guild) you want the bot to be used in
 2. Open `config.json` and locate the field `OPERATING_GUILD`, replace the value `null` with the ID of the server (example: `"OPERATING_GUILD": 361634042317111296,`)
 3. Keep `config.json` open and get the ID of the voice channel you want the bot to play music in
-4. Locate the field `VOICE_CHANNEL` in `config.json`, replace the value `null` with the ID of the voice channel (example: `"VOICE_CHANNEL": 361634042317111301,`)
-5. Run `Main.py` again, it will close after a few seconds. To fix that we need to add the bot to the target server, the bot should've provided a link in the logs, check the `logging` folder for the latest log, and then use that to add the bot into your server
+4. Run `Main.py` again, it will close after a few seconds. To fix that we need to add the bot to the target server, the bot should've provided a link in the logs, check the `logging` folder for the latest log, and then use that to add the bot into your server
