@@ -32,7 +32,8 @@ Go to the [PYMusicBot](https://github.com/vlOd2/PYMusicBot) repository and then 
 
 # 4. Getting the bot ready
 1. Go in to the folder you just extracted and create a file called token.txt, in there, paste the token you have aquired from the Discord developer portal<br> 
-**_MAKE SURE THERE ARE NO SPACES OR ANYTHING ELSE OTHER THAN THE TOKEN IN THE FILE_**
+> [!IMPORTANT]
+> MAKE SURE THERE ARE NO SPACES OR ANYTHING ELSE OTHER THAN THE TOKEN IN THE FILE
 2. Run "Main.py", it should be possible to double click it (Windows only)
 3. It will instantly close, to fix that, you need to setup the config
 
