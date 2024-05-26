@@ -51,8 +51,11 @@ You can find a full list of all extractors [here](https://github.com/yt-dlp/yt-d
 > [!WARNING]
 > Make sure to not include the `IE` part at the end
 
-> [!WARNING]
+> [!CAUTION]
 > It is not recommended to include a lot of extractors, as it will dramatically increase play times, sometimes causing time outs
+
+> [!IMPORTANT]
+> Playlists are currently not supported, so **DO NOT INCLUDE `YoutubePlaylistIE` NOR `YoutubeTabIE`**
 
 By default, this entry is set to
 ```
