@@ -3,7 +3,7 @@ This page contains information about everything to know about `config.yml` (the 
 
 # Introduction
 Unlike previous revisions of PYMusicBot, V2 doesn't need any configuration to properly work!<br>
-However, it's very likely that you will like to configure PYMusicBot, as the initial configuration is pretty bare bones
+However, it's very likely that you will need to configure PYMusicBot, as the initial configuration is pretty bare bones
 
 # Syntax
 PYMusicBot V2 (unlike V1) uses [YAML](https://en.wikipedia.org/wiki/YAML) instead of [JSON](https://en.wikipedia.org/wiki/JSON)<br>
