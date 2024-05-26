@@ -18,3 +18,47 @@ By default, this entry is empty
 ### AdminUsers
 The user IDs which are classified as administrators (PYMusicBot ones)<br>
 By default, this entry is empty
+
+### BannedChannels
+The channel IDs which are disallowed from starting player instances in<br>
+By default, this entry is empty
+
+### BannedUsers
+The user IDs which are prohibited from using any commands (the commands will time out)<br>
+By default, this entry is empty
+
+### FlipURLHostWhitelist
+Value that indicates if `URLHostWhitelist` acts as a blacklist instead of a whitelist<br>
+By default, this entry is set to `false`
+
+### PresenceText
+Value that is used for the bot's presence (playing status)<br>
+By default, this entry is set to `music to you!`
+
+### URLHostWhitelist
+A list containing regex paterns of the allowed hostnames to play from<br>
+By default, this entry is set to
+```
+- youtube.com
+- '*.youtube.com'
+- youtu.be
+- cdn.discordapp.com
+```
+
+### YTDLPExtractors
+A list containing all the extractors to use from `yt-dlp`<br>
+You can find a full list of all extractors [here](https://github.com/yt-dlp/yt-dlp/blob/master/yt_dlp/extractor/_extractors.py)<br>
+> [!WARNING]
+> Make sure to not include the `IE` part at the end
+
+> [!WARNING]
+> It is not recommended to include a lot of extractors, as it will dramatically increase play times, sometimes causing time outs
+
+By default, this entry is set to
+```
+- Youtube
+- YoutubeYtBe
+- YoutubeSearch
+- Generic
+```
+
