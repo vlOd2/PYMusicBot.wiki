@@ -9,7 +9,7 @@ To install them, run the following commands:<br>
 - **Windows**: `python -m pip install git+https://github.com/Rapptz/discord.py/ PyYAML PyNaCl yt-dlp`
 - **Linux**: `python3 -m pip install git+https://github.com/Rapptz/discord.py/ PyYAML PyNaCl yt-dlp`
 
-## Required in path
+## PATH/$PATH requirements
 This bot needs FFmpeg and FFprobe to be in the path environment variable<br>
 [Here](https://ffmpeg.org/download.html) you can find download instructions for FFmpeg and FFprobe<br>
 - **Windows**: To add them to the path environment variable, you can move both of them in `C:\Windows`
