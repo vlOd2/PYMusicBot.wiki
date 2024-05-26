@@ -31,7 +31,7 @@ Go to the [PYMusicBot](https://github.com/vlOd2/PYMusicBot) repository and then 
 2. Click on `Download ZIP`
 3. Extract the folder `PYMusicBot-main` from the ZIP archive (you **must** extract it as PYMusicBot creates some files)
 > [!WARNING]
-> It is recommended to not edit any of the python files if you don't know what you are doing (especially ***config.py***!)
+> It is recommended to not edit any of the python files if you don't know what you are doing (especially ***Config.py***!)
 
 # 4. Finishing up
 1. Go in to the folder you just extracted and create a file called `token.txt`, in there, paste the token you have aquired from the Discord developer portal<br> 
