@@ -33,16 +33,9 @@ Go to the [PYMusicBot](https://github.com/vlOd2/PYMusicBot) repository and then 
 > [!WARNING]
 > It is recommended to not edit any of the python files if you don't know what you are doing (especially ***config.py***!)
 
-# 4. Getting the bot ready
+# 4. Finishing up
 1. Go in to the folder you just extracted and create a file called `token.txt`, in there, paste the token you have aquired from the Discord developer portal<br> 
 > [!NOTE]
 > Make sure there aren't spaces or anything as such other than the token in the file
 2. Run "Main.py", it should be possible to double click it (Windows only)
-3. It will instantly close, to fix that, you need to setup the config
-
-# 5. Finishing up
-You've have the bot ready to be used, but there is no server for it to be used in, follow these steps:<br>
-1. Get the ID of server (guild) you want the bot to be used in
-2. Open `config.json` and locate the field `OPERATING_GUILD`, replace the value `null` with the ID of the server (example: `"OPERATING_GUILD": 361634042317111296,`)
-3. Keep `config.json` open and get the ID of the voice channel you want the bot to play music in
-4. Run `Main.py` again, it will close after a few seconds. To fix that we need to add the bot to the target server, the bot should've provided a link in the logs, check the `logging` folder for the latest log, and then use that to add the bot into your server
+3. You can now enjoy PYMusicBot! Make sure to check out `config.yml` for any additional configuration
