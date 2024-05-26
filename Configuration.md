@@ -58,6 +58,9 @@ By default, this entry is set to
 ```
 - Youtube
 - YoutubeYtBe
+- YoutubeTruncatedID
+- YoutubeTruncatedURL
+- YoutubeConsentRedirect
 - YoutubeSearch
 - Generic
 ```
