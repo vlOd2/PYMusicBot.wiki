@@ -6,9 +6,9 @@ Unlike previous revisions of PYMusicBot, V2 doesn't need any configuration to pr
 However, it's very likely that you will need to configure PYMusicBot, as the initial configuration is pretty bare bones
 
 # Syntax
-PYMusicBot V2 (unlike V1) uses [YAML](https://en.wikipedia.org/wiki/YAML)<br>
+PYMusicBot V2 (unlike V1) uses [YAML](https://yaml.org/)<br>
 The syntax is very human friendly and designed to be easy to use<br>
-You can also reference [this](https://en.wikipedia.org/wiki/YAML) for more details
+You can reference [this](https://en.wikipedia.org/wiki/YAML) for more details
 
 # Entry explanation
 ### AdminRoles
