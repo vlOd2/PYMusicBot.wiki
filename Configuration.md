@@ -10,7 +10,7 @@ PYMusicBot V2 (unlike V1) uses [YAML](https://yaml.org/)<br>
 The syntax is very human friendly and designed to be easy to use<br>
 You can reference [this](https://en.wikipedia.org/wiki/YAML) for more details
 
-# Entry explanation
+# Entry explanations
 ### AdminRoles
 The roles which are classified as administrators (PYMusicBot ones)<br>
 By default, this entry is empty
